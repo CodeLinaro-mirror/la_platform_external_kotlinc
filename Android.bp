@@ -101,6 +101,7 @@ java_import {
         // AdServices is using androidx.datastore_datastore-core which requires the dependency
         "com.android.adservices",
         "com.android.extservices",
+        "com.android.files",
         "com.android.ondevicepersonalization",
     ],
 }
